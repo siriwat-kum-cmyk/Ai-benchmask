@@ -1,0 +1,4 @@
+﻿Model,MAE,RMSE,MAPE (%),R2 Score
+Linear Regression,1.66,2.4619,2.4837,0.7288
+Random Forest Regressor,1.96,3.1139,2.8983,0.5662
+Gradient Boosting Regressor,2.3612,3.4915,3.4837,0.4546
